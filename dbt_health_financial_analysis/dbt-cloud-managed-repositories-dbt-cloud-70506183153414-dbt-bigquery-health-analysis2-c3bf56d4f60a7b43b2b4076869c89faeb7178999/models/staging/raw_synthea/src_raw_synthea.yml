@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw_synthea
+    database: health-analysis-full-flow
+    schema: raw_synthea
+    tables:
+      - name: patients
+      - name: encounters
+      - name: claims_transactions
+      - name: payers
+      - name: conditions
