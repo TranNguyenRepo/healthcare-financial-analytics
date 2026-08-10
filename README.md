@@ -71,6 +71,7 @@ Realistic net recovery on the collectable pool: **~$1.1M** (25% recovery rate,
 ![Pipeline](flow_diagram.svg)
 
 ## Tree Structure:
+```
 Healthcare_Analysis_FullStack/     ← this is repo git (git init ở đây)
 ├── .git/                          
 ├── .gitignore
@@ -88,7 +89,7 @@ Healthcare_Analysis_FullStack/     ← this is repo git (git init ở đây)
 │   └── ...
 ├── output/                        ← bị .gitignore to stop this
 └── synthea-with-dependencies.jar  ← bị .gitignore to stop this
-
+```
 ## Stack
 
 | Layer | Tool |
